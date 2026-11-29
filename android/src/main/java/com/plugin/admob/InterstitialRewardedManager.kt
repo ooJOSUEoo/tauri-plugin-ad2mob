@@ -364,6 +364,10 @@ internal class RewardedManager(
                     .put("adUnitId", currentAdUnitId)
                     .put("amount", reward.amount)
                     .put("type", reward.type)
+                    .apply {
+                        userId?.let { put("userId", it) }
+                        customData?.let { put("customData", it) }
+                    }
             )
         }
     }

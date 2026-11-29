@@ -147,6 +147,10 @@ export interface RewardEarnedEvent {
     adUnitId?: string;
     amount: number;
     type: string;
+    /** `userId` passed to `showRewarded()`, echoed back (only when provided). */
+    userId?: string;
+    /** `customData` passed to `showRewarded()`, echoed back (only when provided). */
+    customData?: string;
 }
 /** Every event emitted by the plugin. Names are stable and namespaced. */
 export type AdMobEventName = 'admob://initialized' | 'admob://consent-changed' | 'admob://tracking-authorization-changed' | 'admob://banner-loaded' | 'admob://banner-failed' | 'admob://banner-opened' | 'admob://banner-clicked' | 'admob://banner-impression' | 'admob://banner-closed' | 'admob://interstitial-loaded' | 'admob://interstitial-failed' | 'admob://interstitial-opened' | 'admob://interstitial-impression' | 'admob://interstitial-clicked' | 'admob://interstitial-closed' | 'admob://rewarded-loaded' | 'admob://rewarded-failed' | 'admob://rewarded-opened' | 'admob://rewarded-impression' | 'admob://rewarded-clicked' | 'admob://rewarded-earned' | 'admob://rewarded-closed';

@@ -186,6 +186,10 @@ export interface RewardEarnedEvent {
   adUnitId?: string
   amount: number
   type: string
+    /** `userId` passed to `showRewarded()`, echoed back (only when provided). */
+  userId?: string
+  /** `customData` passed to `showRewarded()`, echoed back (only when provided). */
+  customData?: string
 }
 
 /** Every event emitted by the plugin. Names are stable and namespaced. */
